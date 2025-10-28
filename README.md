@@ -3,7 +3,7 @@ Proyecto Final - Dispostivios Moviles
 
 
 
-Integrantes:
-Renzo Josue Murillo Alvarez
-Luis Gonzalo Basurco Monroy
-Johan Leonardo Marquez Zuñiga
+## Integrantes:
+* Renzo Josue Murillo Alvarez
+* Luis Gonzalo Basurco Monroy
+* Johan Leonardo Marquez Zuñiga
